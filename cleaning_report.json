@@ -1,0 +1,109 @@
+{
+  "summary": {
+    "main_row_count": 15866,
+    "cleaned_row_count": 15866,
+    "main_column_count": 5,
+    "cleaned_column_count": 5
+  },
+  "columns": {
+    "main_columns": [
+      "date",
+      "year",
+      "market",
+      "currency",
+      "price"
+    ],
+    "cleaned_columns": [
+      "currency",
+      "date",
+      "market",
+      "price",
+      "year"
+    ]
+  },
+  "missing_value_check_before": {
+    "date": {
+      "missing_count": 0,
+      "missing_ratio": 0.0
+    },
+    "year": {
+      "missing_count": 0,
+      "missing_ratio": 0.0
+    },
+    "market": {
+      "missing_count": 0,
+      "missing_ratio": 0.0
+    },
+    "currency": {
+      "missing_count": 0,
+      "missing_ratio": 0.0
+    },
+    "price": {
+      "missing_count": 0,
+      "missing_ratio": 0.0
+    }
+  },
+  "missing_value_check_after": {
+    "currency": {
+      "missing_count": 0,
+      "missing_ratio": 0.0
+    },
+    "date": {
+      "missing_count": 0,
+      "missing_ratio": 0.0
+    },
+    "market": {
+      "missing_count": 0,
+      "missing_ratio": 0.0
+    },
+    "price": {
+      "missing_count": 0,
+      "missing_ratio": 0.0
+    },
+    "year": {
+      "missing_count": 0,
+      "missing_ratio": 0.0
+    }
+  },
+  "type_validation_after": {
+    "invalid_date_format": 0,
+    "invalid_price_format": 0,
+    "invalid_year_format": 0
+  },
+  "key_quality": {
+    "duplicate_count_on_date_market_currency": 0
+  },
+  "analysis_column_check": {
+    "required_columns": [
+      "date",
+      "market",
+      "price"
+    ],
+    "missing_required_columns": [],
+    "recommended_columns": [
+      "year",
+      "currency"
+    ],
+    "available_recommended_columns": [
+      "year",
+      "currency"
+    ],
+    "missing_recommended_columns": [],
+    "ready_for_basic_analysis": true
+  },
+  "cleaning_actions": {
+    "dropped_rows": {
+      "missing_key_columns_date_or_market": 0,
+      "invalid_date_format": 0,
+      "invalid_price_format": 0,
+      "deduplicated_on_date_market_currency": 0
+    },
+    "imputation": {
+      "currency_filled_by_mode": 0,
+      "price_filled_forward": 0,
+      "price_filled_backward": 0,
+      "price_filled_global_median": 0,
+      "global_price_median": 15.505
+    }
+  }
+}

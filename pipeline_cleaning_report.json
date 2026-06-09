@@ -1,0 +1,320 @@
+{
+  "file_checks": [
+    {
+      "file": "cleaned_carbon_prices.csv",
+      "purpose": "target_daily_prices",
+      "row_count": 15866,
+      "column_count": 5,
+      "columns": [
+        "date",
+        "year",
+        "market",
+        "currency",
+        "price"
+      ],
+      "required_columns": [
+        "date",
+        "market",
+        "currency",
+        "price"
+      ],
+      "missing_required_columns": [],
+      "ready_for_analysis": true,
+      "missing_value_count_by_column": {
+        "date": 0,
+        "year": 0,
+        "market": 0,
+        "currency": 0,
+        "price": 0
+      },
+      "missing_value_ratio_by_column": {
+        "date": 0.0,
+        "year": 0.0,
+        "market": 0.0,
+        "currency": 0.0,
+        "price": 0.0
+      }
+    },
+    {
+      "file": "carbon_prices_daily.csv",
+      "purpose": "fallback_target_daily_prices",
+      "row_count": 15866,
+      "column_count": 5,
+      "columns": [
+        "date",
+        "year",
+        "market",
+        "currency",
+        "price"
+      ],
+      "required_columns": [
+        "date",
+        "market",
+        "currency",
+        "price"
+      ],
+      "missing_required_columns": [],
+      "ready_for_analysis": true,
+      "missing_value_count_by_column": {
+        "date": 0,
+        "year": 0,
+        "market": 0,
+        "currency": 0,
+        "price": 0
+      },
+      "missing_value_ratio_by_column": {
+        "date": 0.0,
+        "year": 0.0,
+        "market": 0.0,
+        "currency": 0.0,
+        "price": 0.0
+      }
+    },
+    {
+      "file": "temperature_anomaly_monthly.csv",
+      "purpose": "monthly_climate",
+      "row_count": 2528,
+      "column_count": 7,
+      "columns": [
+        "year_month",
+        "year",
+        "month",
+        "region",
+        "temp_anomaly_c",
+        "temp_anomaly_baseline",
+        "co2_ppm"
+      ],
+      "required_columns": [
+        "year_month",
+        "region",
+        "temp_anomaly_c"
+      ],
+      "missing_required_columns": [],
+      "ready_for_analysis": true,
+      "missing_value_count_by_column": {
+        "year_month": 0,
+        "year": 0,
+        "month": 0,
+        "region": 0,
+        "temp_anomaly_c": 0,
+        "temp_anomaly_baseline": 0,
+        "co2_ppm": 2212
+      },
+      "missing_value_ratio_by_column": {
+        "year_month": 0.0,
+        "year": 0.0,
+        "month": 0.0,
+        "region": 0.0,
+        "temp_anomaly_c": 0.0,
+        "temp_anomaly_baseline": 0.0,
+        "co2_ppm": 0.875
+      }
+    },
+    {
+      "file": "energy_mix_yearly.csv",
+      "purpose": "yearly_energy_mix",
+      "row_count": 1350,
+      "column_count": 14,
+      "columns": [
+        "year",
+        "country",
+        "iso3",
+        "region",
+        "coal_pct",
+        "oil_pct",
+        "gas_pct",
+        "nuclear_pct",
+        "hydro_pct",
+        "solar_pct",
+        "wind_pct",
+        "other_renewables_pct",
+        "renewables_total_pct",
+        "fossil_total_pct"
+      ],
+      "required_columns": [
+        "year",
+        "region",
+        "fossil_total_pct",
+        "renewables_total_pct"
+      ],
+      "missing_required_columns": [],
+      "ready_for_analysis": true,
+      "missing_value_count_by_column": {
+        "year": 0,
+        "country": 0,
+        "iso3": 0,
+        "region": 0,
+        "coal_pct": 0,
+        "oil_pct": 0,
+        "gas_pct": 0,
+        "nuclear_pct": 0,
+        "hydro_pct": 0,
+        "solar_pct": 0,
+        "wind_pct": 0,
+        "other_renewables_pct": 0,
+        "renewables_total_pct": 0,
+        "fossil_total_pct": 0
+      },
+      "missing_value_ratio_by_column": {
+        "year": 0.0,
+        "country": 0.0,
+        "iso3": 0.0,
+        "region": 0.0,
+        "coal_pct": 0.0,
+        "oil_pct": 0.0,
+        "gas_pct": 0.0,
+        "nuclear_pct": 0.0,
+        "hydro_pct": 0.0,
+        "solar_pct": 0.0,
+        "wind_pct": 0.0,
+        "other_renewables_pct": 0.0,
+        "renewables_total_pct": 0.0,
+        "fossil_total_pct": 0.0
+      }
+    },
+    {
+      "file": "co2_emissions_yearly.csv",
+      "purpose": "yearly_co2",
+      "row_count": 1350,
+      "column_count": 8,
+      "columns": [
+        "year",
+        "country",
+        "iso3",
+        "region",
+        "co2_emissions_mt",
+        "population_millions",
+        "co2_per_capita_t",
+        "co2_intensity_kg_per_gdp_usd"
+      ],
+      "required_columns": [
+        "year",
+        "region",
+        "co2_emissions_mt",
+        "co2_per_capita_t"
+      ],
+      "missing_required_columns": [],
+      "ready_for_analysis": true,
+      "missing_value_count_by_column": {
+        "year": 0,
+        "country": 0,
+        "iso3": 0,
+        "region": 0,
+        "co2_emissions_mt": 0,
+        "population_millions": 0,
+        "co2_per_capita_t": 0,
+        "co2_intensity_kg_per_gdp_usd": 0
+      },
+      "missing_value_ratio_by_column": {
+        "year": 0.0,
+        "country": 0.0,
+        "iso3": 0.0,
+        "region": 0.0,
+        "co2_emissions_mt": 0.0,
+        "population_millions": 0.0,
+        "co2_per_capita_t": 0.0,
+        "co2_intensity_kg_per_gdp_usd": 0.0
+      }
+    },
+    {
+      "file": "climate_events.csv",
+      "purpose": "event_signals",
+      "row_count": 50,
+      "column_count": 11,
+      "columns": [
+        "event_id",
+        "date",
+        "year",
+        "month",
+        "region",
+        "event_type",
+        "severity_score",
+        "description",
+        "is_policy",
+        "is_extreme_weather",
+        "is_disaster"
+      ],
+      "required_columns": [
+        "date",
+        "region",
+        "severity_score",
+        "is_policy"
+      ],
+      "missing_required_columns": [],
+      "ready_for_analysis": true,
+      "missing_value_count_by_column": {
+        "event_id": 0,
+        "date": 0,
+        "year": 0,
+        "month": 0,
+        "region": 0,
+        "event_type": 0,
+        "severity_score": 0,
+        "description": 0,
+        "is_policy": 0,
+        "is_extreme_weather": 0,
+        "is_disaster": 0
+      },
+      "missing_value_ratio_by_column": {
+        "event_id": 0.0,
+        "date": 0.0,
+        "year": 0.0,
+        "month": 0.0,
+        "region": 0.0,
+        "event_type": 0.0,
+        "severity_score": 0.0,
+        "description": 0.0,
+        "is_policy": 0.0,
+        "is_extreme_weather": 0.0,
+        "is_disaster": 0.0
+      }
+    }
+  ],
+  "integration_assessment": {
+    "detected_csv_files": [
+      "carbon_prices_daily.csv",
+      "cleaned_carbon_prices.csv",
+      "climate_events.csv",
+      "co2_emissions_yearly.csv",
+      "energy_mix_yearly.csv",
+      "merged_modeling_dataset.csv",
+      "predictions_80_20.csv",
+      "temperature_anomaly_monthly.csv"
+    ],
+    "integration_needed": true,
+    "reason": "Model uses multiple feature sources with daily/monthly/yearly granularity.",
+    "target_file_used": "cleaned_carbon_prices.csv",
+    "data_dir_used": "dataset",
+    "missing_optional_files": []
+  },
+  "post_clean_shapes": {
+    "prices": [
+      15866,
+      6
+    ],
+    "temperature": [
+      2528,
+      7
+    ],
+    "energy_mix": [
+      1350,
+      14
+    ],
+    "co2_emissions": [
+      1350,
+      8
+    ],
+    "climate_events": [
+      50,
+      11
+    ],
+    "merged_for_model": [
+      15866,
+      38
+    ],
+    "feature_dataset": [
+      15716,
+      74
+    ]
+  }
+}

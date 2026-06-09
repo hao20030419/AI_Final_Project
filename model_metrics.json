@@ -1,0 +1,38 @@
+{
+  "split": {
+    "train_ratio": 0.8,
+    "test_ratio": 0.2,
+    "train_rows": 12572,
+    "test_rows": 3144,
+    "train_start": "2005-06-03",
+    "train_end": "2023-12-04",
+    "test_start": "2023-12-04",
+    "test_end": "2026-04-30"
+  },
+  "train_metrics": {
+    "MSE": 0.037834,
+    "MAE": 0.071458,
+    "MedAE": 0.020777,
+    "RMSE": 0.194511,
+    "MAPE": 0.373134,
+    "sMAPE": 0.361554,
+    "WMAPE": 0.348313,
+    "R2": 0.999932,
+    "ExplainedVariance": 0.999932,
+    "MaxError": 6.886274,
+    "DirectionalAccuracyPct": 99.132925
+  },
+  "test_metrics": {
+    "MSE": 7.296056,
+    "MAE": 1.309855,
+    "MedAE": 0.612025,
+    "RMSE": 2.701121,
+    "MAPE": 2.269238,
+    "sMAPE": 2.2651,
+    "WMAPE": 2.436479,
+    "R2": 0.99186,
+    "ExplainedVariance": 0.991927,
+    "MaxError": 17.569923,
+    "DirectionalAccuracyPct": 97.995546
+  }
+}
